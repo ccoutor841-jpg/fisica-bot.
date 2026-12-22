@@ -1,0 +1,21 @@
+{
+  "name": "fisica-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot multifuncional de WhatsApp com comandos em português.",
+  "engines": { "node": ">=20.0.0" },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/commands.js && node --check src/catalog.js && node --check src/store.js && node --check src/selftest.js",
+    "test": "node src/selftest.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "7.2.4",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.33.5"
+  }
+}
