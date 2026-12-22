@@ -1,0 +1,9 @@
+services:
+  fisica-bot:
+    build: .
+    container_name: fisica-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./auth:/app/auth
+      - ./data:/app/data
